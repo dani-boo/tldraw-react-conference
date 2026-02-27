@@ -1,0 +1,273 @@
+{
+  "conference": {
+    "name": "React.js Conf 2015",
+    "dates": ["2015-01-28", "2015-01-29"],
+    "location": "Facebook HQ, CA"
+  },
+  "sessions": [
+    {
+      "id": "2015-01-28-10:00-10:30am",
+      "title": "Keynote",
+      "time": "10:00-10:30am",
+      "day": "Wednesday",
+      "date": "2015-01-28",
+      "speakerIds": ["tom-occhino", "christopher-chedeau"],
+      "description": "Tom and Christopher open the conference with a look at the state of React, discussing the philosophy behind the library and what's coming next for the React ecosystem.",
+      "videoId": "KVZ-P-ZI6W4",
+      "isBreak": false
+    },
+    {
+      "id": "2015-01-28-10:30-11:00am",
+      "title": "Tweak your page in real time, without leaving the comfort of your editor",
+      "time": "10:30-11:00am",
+      "day": "Wednesday",
+      "date": "2015-01-28",
+      "speakerIds": ["brenton-simpson"],
+      "description": "Dev Tools are awesome! They let you experiment with the design and structure of your page by providing instant feedback. Unfortunately, each browser and devtool has its own set that doesn't work with any other's. In this talk, you'll learn how to bring all that instant-feedback magic into your favorite editor, where the key bindings are at your will and your favorite transpilers are at your call.",
+      "videoId": "yaymfLj5tjA",
+      "isBreak": false
+    },
+    {
+      "id": "2015-01-28-11:30-12:00pm",
+      "title": "Unlocking the structure of your React applications with the AST",
+      "time": "11:30-12:00pm",
+      "day": "Wednesday",
+      "date": "2015-01-28",
+      "speakerIds": ["gurdas-nijor"],
+      "description": "Esprima, a parser for Javascript, gives you access to an AST representation of your code. In combination with the power of React, your application is no longer a black box, but a sequence of declarative transformations. In this talk I'll demonstrate how to implement refactoring and metaprogramming tools on React that take advantage of the React AST.",
+      "videoId": "OZGgVxFxSIs",
+      "isBreak": false
+    },
+    {
+      "id": "2015-01-28-12:00-12:30pm",
+      "title": "Data fetching for React applications at Facebook",
+      "time": "12:00-12:30pm",
+      "day": "Wednesday",
+      "date": "2015-01-28",
+      "speakerIds": ["daniel-schafer", "jing-chen"],
+      "description": "Relay is Facebook's new framework for building data-driven React applications. We'll explore how Relay allows developers to declare their data dependencies up front and how GraphQL enables this pattern.",
+      "videoId": "9sc8Pyc51uU",
+      "isBreak": false
+    },
+    {
+      "id": "2015-01-28-2:00-2:30pm",
+      "title": "Communicating with channels",
+      "time": "2:00-2:30pm",
+      "day": "Wednesday",
+      "date": "2015-01-28",
+      "speakerIds": ["james-long"],
+      "description": "CSP (Communicating Sequential Processes) is a powerful technique for coordinating concurrent processes. In JavaScript, we can use generators and channels to implement CSP-style programming. This talk explores how to apply these concepts to React applications for cleaner async code and better control flow.",
+      "videoId": "W2DgDNQZOwo",
+      "isBreak": false
+    },
+    {
+      "id": "2015-01-28-2:30-3:00pm",
+      "title": "react-router increases your productivity",
+      "time": "2:30-3:00pm",
+      "day": "Wednesday",
+      "date": "2015-01-28",
+      "speakerIds": ["michael-jackson"],
+      "description": "Routing is an essential part of every web application. React Router is a complete routing library for React that keeps your UI in sync with the URL. This talk covers the fundamentals of client-side routing and demonstrates how React Router's declarative API makes building complex navigation intuitive.",
+      "videoId": "XZfvW1a8Xac",
+      "isBreak": false
+    },
+    {
+      "id": "2015-01-28-3:30-4:00pm",
+      "title": "Full Stack Flux",
+      "time": "3:30-4:00pm",
+      "day": "Wednesday",
+      "date": "2015-01-28",
+      "speakerIds": ["pete-hunt"],
+      "description": "Pete explores how Flux principles can be applied beyond the client to create full-stack applications. Learn how to use the same unidirectional data flow patterns on both client and server for more predictable and maintainable code.",
+      "videoId": "KtmjkCuV-EU",
+      "isBreak": false
+    },
+    {
+      "id": "2015-01-28-4:00-4:30pm",
+      "title": "Making your app fast with high-performance components",
+      "time": "4:00-4:30pm",
+      "day": "Wednesday",
+      "date": "2015-01-28",
+      "speakerIds": ["jason-bonta"],
+      "description": "Performance is crucial for a great user experience. This talk covers React performance optimization techniques, including shouldComponentUpdate, PureComponent patterns, and strategies for building high-performance React applications that feel fast and responsive.",
+      "videoId": "KYzlpRvWZ6c",
+      "isBreak": false
+    },
+    {
+      "id": "2015-01-28-5:00-5:30pm",
+      "title": "Format data and strings in any language with FormatJS and react-intl",
+      "time": "5:00-5:30pm",
+      "day": "Wednesday",
+      "date": "2015-01-28",
+      "speakerIds": ["eric-ferraiuolo"],
+      "description": "Building international applications requires more than just translating strings. This talk introduces FormatJS and react-intl, a powerful internationalization framework that handles number formatting, date formatting, pluralization, and string translation in a way that feels natural for React developers.",
+      "videoId": "Sla-DkvmIHY",
+      "isBreak": false
+    },
+    {
+      "id": "2015-01-28-5:30-6:00pm",
+      "title": "Hype!",
+      "time": "5:30-6:00pm",
+      "day": "Wednesday",
+      "date": "2015-01-28",
+      "speakerIds": ["ryan-florence"],
+      "description": "Ryan brings the energy with a high-octane exploration of what makes React exciting and why the community is so passionate about it. A fun and inspiring talk to close out the first day.",
+      "videoId": "z5e7kWSHWTg",
+      "isBreak": false
+    },
+    {
+      "id": "2015-01-29-10:00-10:30am",
+      "title": "React Native",
+      "time": "10:00-10:30am",
+      "day": "Thursday",
+      "date": "2015-01-29",
+      "speakerIds": ["christopher-chedeau"],
+      "description": "The announcement that changed mobile development forever. Christopher introduces React Native, demonstrating how React's component model can be used to build truly native mobile applications for iOS and Android using JavaScript and React.",
+      "videoId": "7rDsRXj9-cU",
+      "isBreak": false
+    },
+    {
+      "id": "2015-01-29-10:30-11:00am",
+      "title": "The complementarity of React and Web Components",
+      "time": "10:30-11:00am",
+      "day": "Thursday",
+      "date": "2015-01-29",
+      "speakerIds": ["andrew-rota"],
+      "description": "Web Components and React are often seen as competing technologies, but they can actually work together beautifully. This talk explores how to leverage both technologies, when to use each, and how they complement each other in building modern web applications.",
+      "videoId": "g0TD0efcwVg",
+      "isBreak": false
+    },
+    {
+      "id": "2015-01-29-11:30-12:00pm",
+      "title": "Immutable Data and React",
+      "time": "11:30-12:00pm",
+      "day": "Thursday",
+      "date": "2015-01-29",
+      "speakerIds": ["lee-byron"],
+      "description": "Lee introduces Immutable.js and explains how immutable data structures can dramatically improve React application performance and simplify state management. Learn about the benefits of immutability and how to integrate it into your React workflow.",
+      "videoId": "I7IdS-PbEgI",
+      "isBreak": false
+    },
+    {
+      "id": "2015-01-29-12:00-12:30pm",
+      "title": "Beyond the DOM: How Netflix plans to enhance your television experience",
+      "time": "12:00-12:30pm",
+      "day": "Thursday",
+      "date": "2015-01-29",
+      "speakerIds": ["jafar-husain"],
+      "description": "Netflix's experience building high-performance TV interfaces with React. Jafar discusses the challenges of rendering on low-powered devices, how React's architecture helps, and Netflix's approach to building smooth TV experiences.",
+      "videoId": "eNC0mRYGWgc",
+      "isBreak": false
+    },
+    {
+      "id": "2015-01-29-2:00-2:30pm",
+      "title": "Scalable Data Visualization",
+      "time": "2:00-2:30pm",
+      "day": "Thursday",
+      "date": "2015-01-29",
+      "speakerIds": ["zach-nation"],
+      "description": "Building interactive data visualizations with React and D3. This talk demonstrates techniques for creating performant, scalable visualizations that leverage React's component model while taking advantage of D3's powerful data manipulation capabilities.",
+      "videoId": "2ii1lEkIv1s",
+      "isBreak": false
+    },
+    {
+      "id": "2015-01-29-2:30-3:00pm",
+      "title": "Refracting React",
+      "time": "2:30-3:00pm",
+      "day": "Thursday",
+      "date": "2015-01-29",
+      "speakerIds": ["david-nolen"],
+      "description": "David explores Om, a ClojureScript interface to React, and demonstrates how functional programming concepts from the Lisp family of languages can enhance React development. See how immutability and functional principles lead to simpler, more maintainable applications.",
+      "videoId": "5hGHdETNteE",
+      "isBreak": false
+    },
+    {
+      "id": "2015-01-29-3:30-4:00pm",
+      "title": "Flux Panel",
+      "time": "3:30-4:00pm",
+      "day": "Thursday",
+      "date": "2015-01-29",
+      "speakerIds": ["bill-fisher"],
+      "description": "A panel discussion about Flux, the application architecture for building scalable React applications. Bill Fisher moderates a conversation about different Flux implementations, best practices, and the future of state management in React.",
+      "videoId": "LTj4O7WJJ98",
+      "isBreak": false
+    },
+    {
+      "id": "2015-01-29-4:00-4:30pm",
+      "title": "Codecademy's approach to component communication",
+      "time": "4:00-4:30pm",
+      "day": "Thursday",
+      "date": "2015-01-29",
+      "speakerIds": ["bonnie-eisenman"],
+      "description": "How Codecademy structures component communication in their large-scale React application. Bonnie shares lessons learned, patterns that work, and approaches for managing complex component interactions in a production environment.",
+      "videoId": "ZM6wXoFTY3o",
+      "isBreak": false
+    },
+    {
+      "id": "2015-01-29-5:00-5:30pm",
+      "title": "Static typing with Flow and TypeScript",
+      "time": "5:00-5:30pm",
+      "day": "Thursday",
+      "date": "2015-01-29",
+      "speakerIds": ["james-brantly"],
+      "description": "An introduction to static type checking for JavaScript with Flow and TypeScript. Learn how type systems can catch bugs before runtime, improve code quality, and enhance the developer experience when building React applications.",
+      "videoId": "9PTa9-PPVAc",
+      "isBreak": false
+    },
+    {
+      "id": "2015-01-29-5:30-6:00pm",
+      "title": "Q&A with the team",
+      "time": "5:30-6:00pm",
+      "day": "Thursday",
+      "date": "2015-01-29",
+      "speakerIds": ["multiple-facebook-engineers"],
+      "description": "The React core team answers questions from the conference attendees, covering everything from technical details to the future roadmap of React. A great opportunity to hear directly from the people building React.",
+      "videoId": "EPpkboSKvPI",
+      "isBreak": false
+    }
+  ],
+  "speakers": [
+    { "id": "tom-occhino", "name": "Tom Occhino" },
+    { "id": "christopher-chedeau", "name": "Christopher Chedeau" },
+    { "id": "brenton-simpson", "name": "Brenton Simpson" },
+    { "id": "gurdas-nijor", "name": "Gurdas Nijor" },
+    { "id": "daniel-schafer", "name": "Daniel Schafer" },
+    { "id": "jing-chen", "name": "Jing Chen" },
+    { "id": "james-long", "name": "James Long" },
+    { "id": "michael-jackson", "name": "Michael Jackson" },
+    { "id": "pete-hunt", "name": "Pete Hunt" },
+    { "id": "jason-bonta", "name": "Jason Bonta" },
+    { "id": "eric-ferraiuolo", "name": "Eric Ferraiuolo" },
+    { "id": "ryan-florence", "name": "Ryan Florence" },
+    { "id": "andrew-rota", "name": "Andrew Rota" },
+    { "id": "lee-byron", "name": "Lee Byron" },
+    { "id": "jafar-husain", "name": "Jafar Husain" },
+    { "id": "zach-nation", "name": "Zach Nation" },
+    { "id": "david-nolen", "name": "David Nolen" },
+    { "id": "bill-fisher", "name": "Bill Fisher" },
+    { "id": "bonnie-eisenman", "name": "Bonnie Eisenman" },
+    { "id": "james-brantly", "name": "James Brantly" },
+    { "id": "multiple-facebook-engineers", "name": "Multiple Facebook engineers" }
+  ],
+  "venue": {
+    "mainCopy": "React.js Conf is being held at Facebook HQ in Menlo Park, CA. Unless you're a local, we've arranged preferred rooms at Aloft Silicon Valley, just across the bridge from the conference. Rooms are $189 per night. We will be running shuttle buses between the hotel and the conference. Please note that Facebook HQ is not accessible by public transport, so if you choose your own accommodation we recommend you also organize a car. If you plan to extend your trip, you may wish to choose more vibrant accommodation (like SF downtown).",
+    "places": [
+      {
+        "id": "facebook-hq",
+        "name": "Facebook Headquarters",
+        "address": "1601 Willow Rd, Menlo Park, CA 94025, United States",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=1601+Willow+Rd+Menlo+Park+CA",
+        "imageUrl": "https://images.unsplash.com/photo-1497366216548-37526070297c?w=800&h=450&fit=crop",
+        "soldOut": false
+      },
+      {
+        "id": "accommodation",
+        "name": "Accommodation",
+        "address": "8200 Gateway Blvd, Newark, CA 94560, United States",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=8200+Gateway+Blvd+Newark+CA",
+        "imageUrl": "https://images.unsplash.com/photo-1566073771259-6a8506099945?w=800&h=450&fit=crop",
+        "soldOut": true
+      }
+    ]
+  }
+}
