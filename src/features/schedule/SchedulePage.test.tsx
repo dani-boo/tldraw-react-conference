@@ -18,11 +18,13 @@ describe('SchedulePage', () => {
     expect(screen.getByPlaceholderText(/search sessions or speakers/i)).toBeInTheDocument()
   })
 
-  it('renders schedule table with Time and day columns', () => {
+  it('renders schedule with Time and day columns', () => {
     renderSchedule()
-    expect(screen.getByRole('table', { name: /conference schedule/i })).toBeInTheDocument()
-    expect(screen.getByText('Wednesday')).toBeInTheDocument()
-    expect(screen.getByText('Thursday')).toBeInTheDocument()
+    // Desktop: table; mobile: list. Both have Wednesday/Thursday labels.
+    const wed = screen.getAllByText('Wednesday')
+    const thu = screen.getAllByText('Thursday')
+    expect(wed.length).toBeGreaterThan(0)
+    expect(thu.length).toBeGreaterThan(0)
   })
 
   it('renders at least one session link', () => {
