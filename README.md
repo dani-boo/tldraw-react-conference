@@ -2,6 +2,8 @@
 
 A schedule-first web app for the 2015 React conference. Attendees can browse the schedule, watch session videos, view speakers, and save favourites. No checkout or auth.
 
+![React Conference 2015 tech test app screenshot](public/react-conf-tech-test-screenshot.png)
+
 ## Setup
 
 - **Node**: Use Node 22 (see `.nvmrc`). Run `nvm use` if you use nvm.
