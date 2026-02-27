@@ -141,7 +141,66 @@ export function SchedulePage() {
       </div>
 
       <div className="max-w-7xl mx-auto py-8 px-4 sm:px-6">
-        <div className="bg-white rounded-2xl border border-neutral-200 overflow-hidden shadow-sm">
+        {/* Mobile: stacked by time slot so columns don't fight for space */}
+        <div className="md:hidden space-y-3" role="list" aria-label="Conference schedule">
+          {timeSlots.map((time) => {
+            const dayMap = grouped.get(time) ?? {}
+            const wed = dayMap['2015-01-28']
+            const thu = dayMap['2015-01-29']
+            const hasContent = wed || thu
+            if (!hasContent) return null
+            return (
+              <section
+                key={time}
+                className="bg-white rounded-xl border border-neutral-200 overflow-hidden shadow-sm"
+                role="listitem"
+              >
+                <div className="px-4 py-2.5 bg-neutral-50 font-semibold text-neutral-700 text-sm border-b border-neutral-200">
+                  {time}
+                </div>
+                <div className="divide-y divide-neutral-100">
+                  <div className="px-4 py-3">
+                    <p className="text-xs font-semibold text-neutral-500 uppercase tracking-wide mb-1.5">Wednesday</p>
+                    {wed ? (
+                      wed.isBreak ? (
+                        <span className="text-sm text-neutral-500 italic">{wed.title}</span>
+                      ) : (
+                        <SessionCell
+                          session={wed}
+                          speakerNames={wed.speakerIds.map(speakerNameById)}
+                          isFav={favourites.includes(wed.id)}
+                          onToggleFav={() => handleToggleFav(wed.id)}
+                        />
+                      )
+                    ) : (
+                      <span className="text-sm text-neutral-400">—</span>
+                    )}
+                  </div>
+                  <div className="px-4 py-3">
+                    <p className="text-xs font-semibold text-neutral-500 uppercase tracking-wide mb-1.5">Thursday</p>
+                    {thu ? (
+                      thu.isBreak ? (
+                        <span className="text-sm text-neutral-500 italic">{thu.title}</span>
+                      ) : (
+                        <SessionCell
+                          session={thu}
+                          speakerNames={thu.speakerIds.map(speakerNameById)}
+                          isFav={favourites.includes(thu.id)}
+                          onToggleFav={() => handleToggleFav(thu.id)}
+                        />
+                      )
+                    ) : (
+                      <span className="text-sm text-neutral-400">—</span>
+                    )}
+                  </div>
+                </div>
+              </section>
+            )
+          })}
+        </div>
+
+        {/* Desktop: 3-column table */}
+        <div className="hidden md:block bg-white rounded-2xl border border-neutral-200 overflow-hidden shadow-sm">
           <div className="grid grid-cols-[minmax(0,140px)_1fr_1fr] border-b border-neutral-200 bg-neutral-50">
             <div className="px-4 py-4 font-semibold text-neutral-900 text-sm">Time</div>
             <div className="px-4 py-4 font-semibold text-neutral-900 border-l border-neutral-200">Wednesday</div>
